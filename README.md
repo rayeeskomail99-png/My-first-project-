@@ -7,4 +7,4 @@
 - نتیجه: ارتباط بین ۲ تا VLAN با routing
 
 ## Project 2: DHCP Server Setup
-- راه‌اندازی DHCP روی Ubuntu Server
+- راه‌ DHCP روی Ubuntu Server
