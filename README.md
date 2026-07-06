@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Seyed KUmeil
+# 👋 Hi, I'm Seyed Kumeil
 **IT Support Specialist | Networking Enthusiast**
 
 ---
